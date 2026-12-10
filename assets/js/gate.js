@@ -16,7 +16,7 @@
   st.textContent =
     "html.locked body>*:not(.gate){visibility:hidden!important}" +
     "html.locked body{overflow:hidden}" +
-    ".gate{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:20px;background:#0f2440;overflow:hidden;font-family:Onest,system-ui,sans-serif;font-feature-settings:'locl' 0;transition:opacity .6s cubic-bezier(.2,.8,.2,1),visibility .6s}" +
+    ".gate{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:20px;background:#0f2440;overflow:hidden;font-family:Inter,system-ui,sans-serif;font-feature-settings:'locl' 0;transition:opacity .6s cubic-bezier(.2,.8,.2,1),visibility .6s}" +
     ".gate.out{opacity:0;visibility:hidden}" +
     ".gate::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 31px,rgba(137,207,240,.07) 31px 32px);pointer-events:none}" +
     ".gate::after{content:'';position:absolute;width:560px;height:560px;border-radius:50%;background:#3f9fd8;filter:blur(90px);opacity:.6;top:-220px;right:-160px;pointer-events:none}" +
@@ -24,11 +24,11 @@
     "" +
     "@keyframes gin{from{opacity:0;transform:translateY(30px) scale(.97)}}" +
     ".gate-logo{width:64px;height:64px;margin:0 auto 18px;display:block}" +
-    ".gate small{display:block;font:600 .72rem Onest,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6b7c90;margin-bottom:8px}" +
-    ".gate h1{margin:0 0 8px;font-family:Unbounded,Onest,sans-serif;font-weight:500;font-size:1.6rem;color:#0f2440;letter-spacing:-.04em;line-height:1.1}" +
+    ".gate small{display:block;font:600 .72rem Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6b7c90;margin-bottom:8px}" +
+    ".gate h1{margin:0 0 8px;font-family:Geologica,Inter,sans-serif;font-weight:500;font-size:1.6rem;color:#0f2440;letter-spacing:-.03em;line-height:1.1}" +
     ".gate p{margin:0 0 26px;color:#3d4f66;font-size:.95rem;line-height:1.5}" +
     ".gate-pins{display:flex;justify-content:center;gap:12px}" +
-    ".gate-pins input{width:58px;height:66px;border-radius:12px;border:1.5px solid #e2dccf;background:#fff;text-align:center;font:600 1.6rem Onest,system-ui,sans-serif;color:#0f2440;outline:none;transition:border-color .25s,box-shadow .25s,background .25s,transform .25s;-webkit-text-security:disc}" +
+    ".gate-pins input{width:58px;height:66px;border-radius:12px;border:1.5px solid #e2dccf;background:#fff;text-align:center;font:600 1.6rem Inter,system-ui,sans-serif;color:#0f2440;outline:none;transition:border-color .25s,box-shadow .25s,background .25s,transform .25s;-webkit-text-security:disc}" +
     ".gate-pins input:focus{border-color:#3f9fd8;background:#fff;box-shadow:0 0 0 5px rgba(137,207,240,.35);transform:translateY(-2px)}" +
     ".gate.err .gate-pins input{border-color:#c0392b;background:#fdf0ee}" +
     ".gate.err .gate-pins{animation:gshake .4s}" +
@@ -45,7 +45,7 @@
     g.setAttribute("aria-labelledby", "gate-title");
     g.innerHTML =
       '<form class="gate-box" autocomplete="off">' +
-      '<svg class="gate-logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0f2440"/><path d="M13 12v16M27 12v16M13 20h14" fill="none" stroke="#89cff0" stroke-width="3.4" stroke-linecap="round"/></svg>' +
+      '<svg class="gate-logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="20" fill="#0f2440"/><path d="M13 12v16M27 12v16M13 20h14" fill="none" stroke="#89cff0" stroke-width="3.4" stroke-linecap="round"/></svg>' +
       "<small>Преглед · достъп с код</small>" +
       '<h1 id="gate-title">Нумо Про</h1>' +
       "<p>Сайтът е в процес на разработка.<br>Въведете код за достъп.</p>" +
