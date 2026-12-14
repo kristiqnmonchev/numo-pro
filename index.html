@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Нумо Про – преглед</title>
-<link rel="icon" href="v2/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="v2/assets/img/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,8 +14,8 @@
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #0f2440; color: #3d4a5c; font: 16px/1.5 Inter, system-ui, sans-serif; overflow-x: hidden; }
   body::before { content: ""; position: fixed; width: 620px; height: 620px; border-radius: 50%; background: #3f9fd8; filter: blur(110px); opacity: .5; top: -260px; right: -180px; pointer-events: none; }
   .box { position: relative; width: min(440px, 100%); background: #f3f4f2; border-radius: 28px; padding: 44px 32px 36px; text-align: center; box-shadow: 0 40px 90px -30px rgba(0, 0, 0, .6); }
-  .box.wide { width: min(760px, 100%); padding: 40px 32px 32px; }
-  .mark { width: 60px; height: 60px; margin: 0 auto 18px; border-radius: 50%; background: #89cff0; color: #0f2440; display: grid; place-content: center; font: 500 28px Geologica, sans-serif; }
+  .box.wide { width: min(1040px, 100%); padding: 40px 32px 32px; }
+  .mark { display: block; width: 64px; height: auto; margin: 0 auto 18px; }
   small { display: block; font-size: 13px; font-weight: 500; color: #738095; margin-bottom: 6px; }
   h1 { margin: 0 0 8px; font: 500 30px/1.1 Geologica, Inter, sans-serif; letter-spacing: -.03em; color: #0f2440; }
   p { margin: 0 0 26px; font-size: 15px; }
@@ -26,7 +26,7 @@
   .err .pins { animation: shake .4s; }
   @keyframes shake { 25% { transform: translateX(-10px); } 75% { transform: translateX(10px); } }
   .msg { min-height: 22px; margin-top: 14px; font-size: 14px; font-weight: 600; color: #c0392b; }
-  .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; text-align: left; }
+  .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; text-align: left; }
   .choice { display: flex; flex-direction: column; gap: 8px; padding: 26px; border-radius: 22px; background: #fff; border: 1px solid #dfe3e6; color: inherit; text-decoration: none; transition: transform .25s, box-shadow .25s, border-color .25s; }
   .choice:hover, .choice:focus-visible { transform: translateY(-3px); border-color: #0f2440; box-shadow: 0 24px 44px -28px rgba(15, 36, 64, .5); outline: none; }
   .choice.dark { background: #0f2440; border-color: #0f2440; color: #b7c6d8; }
@@ -38,13 +38,13 @@
   .go { margin-top: 10px; font-size: 14.5px; font-weight: 600; color: #0f2440; }
   .dark .go { color: #89cff0; }
   [hidden] { display: none !important; }
-  @media (max-width: 620px) { .choices { grid-template-columns: 1fr; } }
+  @media (max-width: 860px) { .choices { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 
 <form class="box" id="gate" autocomplete="off" hidden>
-  <div class="mark">Н</div>
+  <img class="mark" src="v2/assets/img/logo-mark.png" alt="Нумо Про">
   <small>Преглед · достъп с код</small>
   <h1>Нумо Про</h1>
   <p>Сайтът е в процес на разработка.<br>Въведете код за достъп.</p>
@@ -58,10 +58,10 @@
 </form>
 
 <div class="box wide" id="pick" hidden>
-  <div class="mark">Н</div>
+  <img class="mark" src="v2/assets/img/logo-mark.png" alt="Нумо Про">
   <small>Нумо Про · преглед</small>
   <h1>Изберете версия</h1>
-  <p>Двете версии са с едно и също съдържание и различна визия.</p>
+  <p>Трите версии са с едно и също съдържание и различна визия.</p>
   <div class="choices">
     <a class="choice" href="v1/index.html">
       <span class="num">Версия 1</span>
@@ -74,6 +74,12 @@
       <b>Заоблена корпоративна</b>
       <span class="d">Плаваща навигация, заоблени панели и решетка с услуги.</span>
       <span class="go">Отворете версия 2 →</span>
+    </a>
+    <a class="choice" href="v3/index.html">
+      <span class="num">Версия 3</span>
+      <b>Класическа корпоративна</b>
+      <span class="d">Серифни заглавия, прави линии и тъмна начална секция.</span>
+      <span class="go">Отворете версия 3 →</span>
     </a>
   </div>
 </div>

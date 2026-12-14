@@ -1,4 +1,5 @@
 .DS_Store
 build.py
+build_v3.py
 _sprite.html
 __pycache__/

@@ -495,3 +495,8 @@ img { filter: saturate(.9); }
 @media (max-width: 620px) {
   .calc-row { grid-template-columns: 1fr; }
 }
+
+/* Лого като изображение */
+.logo { gap: 11px; }
+.logo .logo-m { height: 38px; width: auto; }
+.logo .logo-w { height: 15px; width: auto; }
