@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Нумо Про – преглед</title>
-<link rel="icon" href="v2/assets/img/favicon.png" type="image/png">
+<link rel="icon" href="v1/assets/img/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -37,6 +37,10 @@
   .choice span.d { font-size: 14.5px; }
   .go { margin-top: 10px; font-size: 14.5px; font-weight: 600; color: #0f2440; }
   .dark .go { color: #89cff0; }
+  .sw { display: flex; height: 54px; border-radius: 14px; overflow: hidden; border: 1px solid #dfe3e6; margin-bottom: 8px; }
+  .sw i { flex: 1; }
+  .num.o { background: #fbe6d2; color: #3b2317; }
+  .num.g { background: #f6ecc0; color: #2c3119; }
   [hidden] { display: none !important; }
   @media (max-width: 860px) { .choices { grid-template-columns: 1fr; } }
 </style>
@@ -44,7 +48,7 @@
 <body>
 
 <form class="box" id="gate" autocomplete="off" hidden>
-  <img class="mark" src="v2/assets/img/logo-mark.png" alt="Нумо Про">
+  <img class="mark" src="v1/assets/img/logo-mark.png" alt="Нумо Про">
   <small>Преглед · достъп с код</small>
   <h1>Нумо Про</h1>
   <p>Сайтът е в процес на разработка.<br>Въведете код за достъп.</p>
@@ -58,28 +62,31 @@
 </form>
 
 <div class="box wide" id="pick" hidden>
-  <img class="mark" src="v2/assets/img/logo-mark.png" alt="Нумо Про">
+  <img class="mark" src="v1/assets/img/logo-mark.png" alt="Нумо Про">
   <small>Нумо Про · преглед</small>
-  <h1>Изберете версия</h1>
-  <p>Трите версии са с едно и също съдържание и различна визия.</p>
+  <h1>Изберете палитра</h1>
+  <p>Сайтът е един и същ, в три цветови палитри.</p>
   <div class="choices">
-    <a class="choice" href="v1/index.html">
-      <span class="num">Версия 1</span>
-      <b>Модерна и по-свободна</b>
-      <span class="d">Едри заглавия, карусел с услуги и табове за технологиите.</span>
-      <span class="go">Отворете версия 1 →</span>
+    <a class="choice" href="v1/index.html?p=blue">
+      <span class="sw"><i style="background:#0f2440"></i><i style="background:#3f9fd8"></i><i style="background:#89cff0"></i><i style="background:#dceefb"></i><i style="background:#f7f3ec"></i></span>
+      <span class="num">Палитра 1</span>
+      <b>Синя</b>
+      <span class="d">Тъмно синьо и бебешко синьо върху топъл светъл фон.</span>
+      <span class="go">Отворете синята →</span>
     </a>
-    <a class="choice dark" href="v2/index.html">
-      <span class="num">Версия 2</span>
-      <b>Заоблена корпоративна</b>
-      <span class="d">Плаваща навигация, заоблени панели и решетка с услуги.</span>
-      <span class="go">Отворете версия 2 →</span>
+    <a class="choice" href="v1/index.html?p=orange">
+      <span class="sw"><i style="background:#3b2317"></i><i style="background:#b4532c"></i><i style="background:#f3bf95"></i><i style="background:#fbe6d2"></i><i style="background:#f6f0e7"></i></span>
+      <span class="num o">Палитра 2</span>
+      <b>Оранжева</b>
+      <span class="d">Теракотата на креслото и дъбът: топло кафяво, праскова и кремав фон.</span>
+      <span class="go">Отворете оранжевата →</span>
     </a>
-    <a class="choice" href="v3/index.html">
-      <span class="num">Версия 3</span>
-      <b>Класическа корпоративна</b>
-      <span class="d">Серифни заглавия, прави линии и тъмна начална секция.</span>
-      <span class="go">Отворете версия 3 →</span>
+    <a class="choice" href="v1/index.html?p=green">
+      <span class="sw"><i style="background:#2c3119"></i><i style="background:#a9583a"></i><i style="background:#cbd89c"></i><i style="background:#f6ecc0"></i><i style="background:#f1f0ea"></i></span>
+      <span class="num g">Палитра 3</span>
+      <b>Зелена</b>
+      <span class="d">По цветовете на офиса: маслинено зелено, пастелно жълто, теракота и неутрално сиво.</span>
+      <span class="go">Отворете зелената →</span>
     </a>
   </div>
 </div>
