@@ -19,6 +19,8 @@
   --od-3: #93abc6;
   --od-4: #8199b5;
   --paper: #fbfaf7;
+  --logo-word: #141d21;
+  --logo-box: #243858;
   --r-lg: 26px;
   --r-md: 18px;
   --r-sm: 12px;
@@ -77,7 +79,6 @@ h3 { font-size: 1.28rem; font-weight: 650; letter-spacing: -0.02em; line-height:
 .header.scrolled { border-bottom-color: var(--line); }
 .header-in { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px 0; position: relative; }
 .logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 600; font-size: 1.08rem; letter-spacing: -0.03em; }
-.logo-mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; background: var(--ink); color: var(--aqua); font-size: 1rem; }
 .nav { display: flex; align-items: center; gap: 28px; }
 .nav a { font-weight: 550; font-size: 0.96rem; padding: 6px 0; position: relative; }
 .nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--aqua-deep); transform: scaleX(0); transform-origin: left; transition: transform .25s ease; }
@@ -505,8 +506,6 @@ img { filter: saturate(.9); }
 
 /* Лого като изображение */
 .logo { gap: 11px; }
-.logo .logo-m { height: 38px; width: auto; }
-.logo .logo-w { height: 15px; width: auto; }
 
 /* реални снимки: екип и фон */
 .people { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
@@ -515,7 +514,7 @@ img { filter: saturate(.9); }
 .person-c > div { padding: clamp(20px, 2.4vw, 32px); display: grid; gap: 8px; align-content: center; }
 .person-c small { color: var(--aqua-deep); font-weight: 650; text-transform: uppercase; letter-spacing: .07em; font-size: 0.75rem; }
 .person-c p { color: var(--soft); }
-.about-img img { object-position: 60% 35%; }
+.about-img img { aspect-ratio: 1; object-position: 50% 80%; }
 .cta { background: linear-gradient(100deg, rgb(var(--ink-rgb) / .95) 0%, rgb(var(--ink-rgb) / .84) 55%, rgb(var(--ink-rgb) / .66) 100%), url(../img/kantora.jpg) center 42% / cover no-repeat; color: #fff; }
 .cta h2 { color: #fff; }
 .cta p { color: var(--od-2); }
@@ -544,9 +543,9 @@ html[data-theme="green"] {
   --od-3: #b4b89c;
   --od-4: #9da185;
   --paper: #faf9f4;
+  --logo-word: #2c3119;
+  --logo-box: #5d6733;
 }
-html[data-theme="green"] .logo .logo-m { filter: hue-rotate(-140deg) saturate(.55) brightness(.92); }
-html[data-theme="green"] .logo .logo-w { filter: grayscale(1) brightness(.75) sepia(.5) hue-rotate(25deg); }
 
 /* ───────── Палитра „Оранжева“: теракотата на креслото, дъб и топъл крем ───────── */
 html[data-theme="orange"] {
@@ -569,6 +568,21 @@ html[data-theme="orange"] {
   --od-3: #c6ae9a;
   --od-4: #ad957f;
   --paper: #fcf8f2;
+  --logo-word: #3b2317;
+  --logo-box: #b4532c;
 }
-html[data-theme="orange"] .logo .logo-m { filter: hue-rotate(172deg) saturate(1.05) brightness(.95); }
-html[data-theme="orange"] .logo .logo-w { filter: grayscale(1) brightness(.7) sepia(.7) hue-rotate(-15deg); }
+
+/* лого */
+.logo-svg { display: block; height: 22px; width: auto; aspect-ratio: 2000 / 280; flex: none; }
+.footer .logo-svg { height: 24px; }
+@media (max-width: 560px) { .logo-svg { height: 20px; } }
+
+/* снимки от офиса */
+.ofis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.ofis img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--r-lg); }
+.contact-photo { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 48%; border-radius: var(--r-lg); }
+@media (max-width: 760px) {
+  .ofis { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -20px; padding-inline: 20px; scroll-padding-left: 20px; scrollbar-width: none; }
+  .ofis::-webkit-scrollbar { display: none; }
+  .ofis img { flex: 0 0 78%; width: 78%; scroll-snap-align: start; }
+}
