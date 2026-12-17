@@ -586,3 +586,11 @@ html[data-theme="orange"] {
   .ofis::-webkit-scrollbar { display: none; }
   .ofis img { flex: 0 0 78%; width: 78%; scroll-snap-align: start; }
 }
+
+/* Калкулатор на телефон: трите бутона за дейност се побират в картата */
+@media (max-width: 560px) {
+  .picker > * { min-width: 0; }
+  .calc .picker-in, .calc .picker-out { padding-inline: 20px; }
+  .calc .seg { display: flex; }
+  .calc .seg button { flex: 1 1 auto; padding-inline: 8px; font-size: 0.86rem; }
+}
